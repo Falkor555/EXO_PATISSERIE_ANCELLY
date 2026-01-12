@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./src/style.css">
+    <title>Pâtisserie Ancelly</title>
+  </head>
+  <body>
+
+    <nav>
+      <div class="topnav">
+        <h1>Pâtisserie Ancelly</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul id="navMenu">
+          <li><a href="#accueil" onclick="closeMenu()">Accueil</a></li>
+          <li><a href="#produits" onclick="closeMenu()">Produits</a></li>
+          <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="accueil" class="hero">
+      <div class="container">
+        <h2>Bienvenue à la Pâtisserie Ancelly</h2>
+        <p>Des pâtisseries artisanales faites avec passion depuis 1982</p>
+      </div>
+    </section>
+
+    <section id="produits">
+      <div class="container">
+        <h2>Nos Produits</h2>
+        <div class="produits-grid">
+          
+          <div class="produit-card">
+            <img src="./img/gateau.png" alt="Éclairs">
+            <h3>Éclairs</h3>
+            <p>Éclairs au chocolat, café ou vanille.</p>
+            <p class="prix">À partir de 3,50€</p>
+          </div>
+          
+          <div class="produit-card">
+            <img src="./img/gateau.png" alt="Tartes">
+            <h3>Tartes aux fruits</h3>
+            <p>Tartes fraîches aux fruits de saison.</p>
+            <p class="prix">À partir de 22€</p>
+          </div>
+          
+          <div class="produit-card">
+            <img src="./img/gateau.png" alt="Gâteaux">
+            <h3>Gâteaux personnalisés</h3>
+            <p>Gâteaux sur mesure pour vos événements.</p>
+            <p class="prix">Sur devis</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Nous Contacter</h2>
+        <div class="contact-grid">
+          
+          <div class="contact-info">
+            <h3>Adresse</h3>
+            <p>15 Rue de la Gourmandise<br>75001 Paris, France</p>
+            
+            <h3>Téléphone</h3>
+            <p><a href="tel:+33123456789">01 23 45 67 89</a></p>
+            
+            <h3>Email</h3>
+            <p><a href="mailto:contact@patisserie-ancelly.fr">contact@patisserie-ancelly.fr</a></p>
+          </div>
+          
+          <div class="horaires">
+            <h3>Horaires</h3>
+            <table>
+              <tr>
+                <td>Lundi</td>
+                <td>Fermé</td>
+              </tr>
+              <tr>
+                <td>Mardi - Vendredi</td>
+                <td>7h00 - 19h30</td>
+              </tr>
+              <tr>
+                <td>Samedi</td>
+                <td>7h00 - 20h00</td>
+              </tr>
+              <tr>
+                <td>Dimanche</td>
+                <td>8h00 - 13h00</td>
+              </tr>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Pâtisserie Ancelly. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+      }
+      
+      function closeMenu() {
+        document.getElementById('navMenu').classList.remove('active');
+      }
+    </script>
+
+  </body>
+</html>
